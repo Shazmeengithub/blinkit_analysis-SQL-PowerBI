@@ -4,8 +4,8 @@
 
 
 ## 📈 Live Dashboard
-🔗 **View Full Dashboard Here:** *[Add your Power BI Public Link Here]*  
-(Replace this with your actual published Power BI dashboard link.)
+🔗 **View Full Dashboard Here:** *[https://app.powerbi.com/view?r=eyJrIjoiYjIwMTI1ZTAtZTA1Yi00ZWU1LTg4NGItZGZiYmU3ZDZkODEyIiwidCI6IjVjZTJiMzZmLTA0OTMtNGU5MC1hOWJjLThmNWFhYTc1OTQ2ZCJ9]*  
+
 
 ---
 ## 🚀 Overview
